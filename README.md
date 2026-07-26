@@ -1,5 +1,4 @@
 # IT-Projects_Portfolio
-# IT Projects Portfolio
 
 Welcome! I'm an IT Infrastructure student at Belgium Campus ITversity.
 
