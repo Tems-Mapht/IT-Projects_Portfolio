@@ -42,3 +42,4 @@ Router-on-a-stick is configured on R1 GigabitEthernet0/0. Each VLAN has a subint
 
 ## Design limitations
 This is a compact simulation with one router, two switches, one server and one workstation per department. It does not demonstrate high availability, redundant links, production-grade firewalling, wireless access or Internet edge security.
+<img width="921" height="801" alt="Topology" src="https://github.com/user-attachments/assets/44e659ff-7135-4532-bc16-c406c2a43431" />
