@@ -6,6 +6,7 @@ This repository contains academic projects completed during my diploma, demonstr
 
 ## Projects
 
+- [Nexora Technologies - Enterprise Network Design](IT-Projects_Portfolio/Network%20Dev/Nexora-Enterprise-Network/)
 - Network Development
 - DevOps
 - IoT 
