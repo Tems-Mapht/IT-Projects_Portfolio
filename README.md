@@ -6,12 +6,11 @@ This repository contains projects demonstrating skills and interests in networki
 
 ## Projects
 
-### Personal Projects
-- [Network Traffic Analysis](IT-Projects_Portfolio/Personal%20Projects/Network-Traffic-Analysis/)
-
-### Academic Projects
+### Network Development
 - [Nexora Technologies - Enterprise Network Design](IT-Projects_Portfolio/Network%20Dev/Nexora-Enterprise-Network/)
-- Network Development
+- [Network Traffic Analysis (Personal Project)](IT-Projects_Portfolio/Network%20Dev/Network-Traffic-Analysis/)
+
+### Other Projects
 - DevOps
 - IoT
 - Kali Linux Security Labs
